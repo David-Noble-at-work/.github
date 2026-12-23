@@ -1,7 +1,7 @@
 ---
 title: ".github"
 description: "David-Noble-at-work's community health files, issue forms, issue model and workflow templates"
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # .github
@@ -17,6 +17,6 @@ David-Noble-at-work's own repository. GitHub serves the community health files a
 | `.github/ISSUE_TEMPLATE/` | The issue forms, one for each type label |
 | `.github/pull_request_template.md` | The description every pull request starts from |
 | `workflow-templates/triage.yml` | The Triage workflow template: a new issue goes to Triage: David-Noble-at-work, with its Area and Severity labels |
-| `workflow-templates/credentials-check.yml`, `credentials-check.sh` and `credentials-check.json` | The daily credentials check: its workflow, script and permissions file. The New workflow page doesn't offer it, since the workflow alone can't run: a repository takes all three by hand, the workflow in `.github/workflows/` and the script and permissions file in `.github/credentials-check/`; the secret and variables it reads, and how to run it once to check it, are in [the credentials guide, § 7](https://github.com/NobleFactor/noblefactor-engprod/blob/develop/docs/reference/issue-tracking-credentials.md#checking). Their source is noblefactor-engprod's `workflow-templates/` (NobleFactor/noblefactor-engprod#613) |
-| `.github/workflows/triage.yml`, `credentials-check.yml` and `.github/credentials-check/` | This repository's own Triage and daily credentials check, copies of the templates |
+| `workflow-templates/credentials-check.yml` | The daily credentials check, which runs its script and permissions file from noblefactor-engprod. The New workflow page doesn't offer it: a repository takes it by hand, one file, in `.github/workflows/`; the secret and variables it reads, and how to run it once to check it, are in [the credentials guide, § 7](https://github.com/NobleFactor/noblefactor-engprod/blob/develop/docs/reference/issue-tracking-credentials.md#checking). Its source is noblefactor-engprod's `workflow-templates/` (NobleFactor/noblefactor-engprod#613, NobleFactor/noblefactor-engprod#712) |
+| `.github/workflows/triage.yml` and `credentials-check.yml` | This repository's own Triage and daily credentials check, copies of the templates |
 | `.github/workflows/quality-gate.yml` | This repository's own check: every YAML and JSON file parses |
