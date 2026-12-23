@@ -1,0 +1,18 @@
+# The daily Triage sweep of this account (NobleFactor/noblefactor-engprod#738). It calls noblefactor-engprod's
+# triage-sweep.yml, which adds each open issue of this account that breaks a classification rule to the account's Triage
+# project, an issue on no project among them, and comments on it to say why. A sweep that fails raises an alert here.
+name: Triage sweep
+on:
+  schedule:
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  sweep:
+    uses: NobleFactor/noblefactor-engprod/.github/workflows/triage-sweep.yml@develop
+    with:
+      kind: user
+    secrets:
+      ADD_TO_PROJECT_PAT: ${{ secrets.ADD_TO_PROJECT_PAT }}
