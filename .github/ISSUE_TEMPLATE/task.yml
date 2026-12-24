@@ -38,7 +38,7 @@ body:
   id: evidence
   attributes:
     label: Evidence of completion
-    description: What will be true when this is done, shown in a comment before it closes. For work that changes code, name the run that will show it working and the test that will fail if it breaks again.
+    description: What will be true when this is done, shown in a comment before it closes. For work that changes code, name the run that will show it working and the test that will fail if it breaks.
   validations:
     required: true
 - type: textarea
