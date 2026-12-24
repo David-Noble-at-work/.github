@@ -40,7 +40,7 @@ body:
     label: Plan and design documents
     description: The plan, if one is opened, and the design documents this bears on.
     value: |
-      | Document | Link |
+      | Kind | Document |
       | --- | --- |
       | Plan | Not yet opened |
   validations:

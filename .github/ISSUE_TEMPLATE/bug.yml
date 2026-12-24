@@ -14,17 +14,31 @@ body:
   validations:
     required: true
 - type: textarea
-  id: what
+  id: problem
   attributes:
-    label: What happens
+    label: Problem
     description: What goes wrong, how to make it happen, and what should happen instead.
   validations:
     required: true
 - type: textarea
+  id: solution
+  attributes:
+    label: Solution, if known
+    description: A summary. Say where it is unproven.
+  validations:
+    required: false
+- type: textarea
+  id: questions
+  attributes:
+    label: Outstanding questions
+    description: What still has to be answered.
+  validations:
+    required: false
+- type: textarea
   id: evidence
   attributes:
     label: Evidence of completion
-    description: What a comment on this issue will show before it closes.
+    description: What will be true when this is done, shown in a comment before it closes. For work that changes code, name the run that will show it working and the test that will fail if it breaks.
   validations:
     required: true
 - type: textarea
@@ -33,7 +47,7 @@ body:
     label: Plan and design documents
     description: The plan, if one is opened, and the design documents this bears on.
     value: |
-      | Document | Link |
+      | Kind | Document |
       | --- | --- |
       | Plan | Not yet opened |
   validations:

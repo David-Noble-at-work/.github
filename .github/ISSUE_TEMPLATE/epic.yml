@@ -14,17 +14,17 @@ body:
   validations:
     required: true
 - type: textarea
-  id: what
+  id: owns
   attributes:
-    label: What
-    description: The body of work, and who owns it.
+    label: What it owns
+    description: The body of work, who owns it, and the features it breaks into.
   validations:
     required: true
 - type: textarea
   id: evidence
   attributes:
     label: Evidence of completion
-    description: What a comment on this issue will show before it closes.
+    description: An epic closes when its features do. Say what will show that they are done.
   validations:
     required: true
 - type: textarea
@@ -33,7 +33,7 @@ body:
     label: Plan and design documents
     description: The plan, if one is opened, and the design documents this bears on.
     value: |
-      | Document | Link |
+      | Kind | Document |
       | --- | --- |
       | Plan | Not yet opened |
   validations:
