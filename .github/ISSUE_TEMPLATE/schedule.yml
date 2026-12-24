@@ -17,21 +17,21 @@ body:
   id: what
   attributes:
     label: Deliverable
-    description: What the schedule delivers.
+    description: What the schedule delivers. Say what the Owner has today, and what they will have when the last step closes.
   validations:
     required: true
 - type: textarea
   id: exit
   attributes:
     label: Exit criteria
-    description: How we'll know it's finished.
+    description: How we'll know it's finished. Give each criterion a checkbox, since the schedule closes only when every box is ticked.
   validations:
     required: true
 - type: textarea
   id: evidence
   attributes:
     label: Evidence of completion
-    description: What a comment on this issue will show before it closes.
+    description: What a comment on this issue will show before it closes, as proof that each criterion is met.
   validations:
     required: true
 - type: textarea
@@ -40,7 +40,7 @@ body:
     label: Plan and design documents
     description: The plan, if one is opened, and the design documents this bears on.
     value: |
-      | Document | Link |
+      | Kind | Document |
       | --- | --- |
       | Plan | Not yet opened |
   validations:
