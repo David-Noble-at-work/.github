@@ -7,10 +7,10 @@ body:
   id: area
   attributes:
     label: Area
-    description: Is this issue's own work product or engineering?
+    description: Always Engineering. Somebody steps through a scenario to confirm that the product under test supports it.
     options:
-    - Product
     - Engineering
+    default: 0
   validations:
     required: true
 - type: textarea
