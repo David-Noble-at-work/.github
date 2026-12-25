@@ -25,6 +25,8 @@ body:
   attributes:
     label: Exit criteria
     description: How we'll know it's finished. Give each criterion a checkbox, since the schedule closes only when every box is ticked.
+    value: |
+      - [ ] The roadmap, the deliverables, the exit criteria, the plans, and what the schedule delivered agree.
   validations:
     required: true
 - type: textarea
@@ -38,10 +40,10 @@ body:
   id: documents
   attributes:
     label: Plan and design documents
-    description: The plan, if one is opened, and the design documents this bears on.
+    description: The roadmap that this schedule carries out, and the design documents it bears on. A plan belongs to the issues it covers.
     value: |
       | Kind | Document |
       | --- | --- |
-      | Plan | Not yet opened |
+      | Roadmap | Not yet written |
   validations:
     required: true
